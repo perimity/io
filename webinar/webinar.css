@@ -23,3 +23,4 @@ form.reg label.check input{width:20px;height:20px;min-height:0;margin:2px 0 0;pa
 .cal{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
 .cal a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:#fff;text-decoration:none;font-weight:600}
 @media (max-width:640px){form.reg{grid-template-columns:1fr;padding:18px}}
+.video{margin:28px auto 8px;max-width:300px}.video iframe{display:block;width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#14121a}.video figcaption{text-align:center;font-size:.9rem;margin-top:10px}
